@@ -1,0 +1,38 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Local logs and runtime output
+*.log
+backend.log
+uploads/
+test_equations/
+
+# Large generated datasets and splits
+data/raw/
+data/merged_dataset/
+data/dataset_phase1/
+data/dataset_calculus/
+data/handwriting_samples/
+data/crohme_extracted/
+data/splits/
+data/splits_calculus/
+data/new_data/
+
+# Trained model artifacts and checkpoints
+ml/calculus_models/
+ml/diverse_models/
+ml/recognition_result_*.png
+ml/full_models/
+*.h5
+*.keras
+
+# OS/editor files
+.DS_Store
+Thumbs.db
